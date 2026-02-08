@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curl & Bloom</title>
+  <!-- NOTE: Replace fonts later if desired -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fbf7f5;
+      --ink: #3a2a2a;
+      --purple: #7a5fa4;
+      --coral: #e27a6c;
+      --gold: #c9a24d;
+      --sage: #8a9b7c;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      font-family: "Playfair Display", serif;
+      font-weight: 600;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+    }
+
+    header {
+      text-align: center;
+      padding: 5rem 1.5rem 3rem;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+    }
+
+    /* Gateway cards */
+    .gateway {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 3rem;
+      margin-top: 4rem;
+    }
+
+    .card {
+      position: relative;
+      padding: 2.5rem;
+      border-radius: 32px;
+      background: white;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      overflow: hidden;
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.8rem;
+    }
+
+    .card p {
+      margin-bottom: 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      border-radius: 999px;
+      font-weight: 500;
+      color: white;
+    }
+
+    .btn.purple { background: var(--purple); }
+    .btn.coral { background: var(--coral); }
+
+    /* Image placeholder */
+    .image-placeholder {
+      width: 100%;
+      height: 180px;
+      border-radius: 20px;
+      background: #eee;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    /* Curl / floral SVG placeholders */
+    .curl-accent {
+      position: absolute;
+      pointer-events: none;
+      opacity: 0.35;
+    }
+
+    .curl-top-left {
+      top: -40px;
+      left: -40px;
+      width: 180px;
+      height: 180px;
+    }
+
+    .curl-bottom-right {
+      bottom: -40px;
+      right: -40px;
+      width: 200px;
+      height: 200px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem 1.5rem;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===================
+       GATEWAY / HOME PAGE
+       =================== -->
+
+  <header>
+    <h1>Curl & Bloom</h1>
+    <!-- NOTE: Write a short, warm philosophy statement here -->
+    <p>
+      <!-- EDIT HERE -->
+      Add a brief welcome and guiding idea for Curl & Bloom.
+    </p>
+  </header>
+
+  <main class="container">
+    <section class="gateway">
+
+      <!-- NATURAL HAIR CARD -->
+      <div class="card">
+        <!-- NOTE: Replace this div with an actual image -->
+        <div class="image-placeholder">
+          Image for natural hair journey
+        </div>
+
+        <h2>Learning to Care for Your Natural Hair</h2>
+        <!-- NOTE: Add a short description for adults relearning natural hair -->
+        <p><!-- EDIT HERE --></p>
+        <a href="natural-hair/index.html" class="btn purple">Enter Natural Hair</a>
+
+        <!-- NOTE: Decorative curl/flower accent (SVG goes here later) -->
+        <div class="curl-accent curl-top-left"></div>
+      </div>
+
+      <!-- CHILDREN'S CURLS CARD -->
+      <div class="card">
+        <!-- NOTE: Replace this div with an actual image -->
+        <div class="image-placeholder">
+          Image for caring for children’s curls
+        </div>
+
+        <h2>Caring for Your Child’s Curls</h2>
+        <!-- NOTE: Add a short description for parents -->
+        <p><!-- EDIT HERE --></p>
+        <a href="children/index.html" class="btn coral">Enter Children’s Curls</a>
+
+        <!-- NOTE: Decorative curl/flower accent (SVG goes here later) -->
+        <div class="curl-accent curl-bottom-right"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    © Curl & Bloom
+  </footer>
+
+</body>
+</html>
+
+
+<!-- =============================
+     NATURAL HAIR SECTION PAGE
+     File: /natural-hair/index.html
+     ============================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curl & Bloom – Natural Hair</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fbf7f5;
+      --ink: #3a2a2a;
+      --purple: #7a5fa4;
+      --coral: #e27a6c;
+      --gold: #c9a24d;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      font-family: "Playfair Display", serif;
+      font-weight: 600;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 2rem;
+    }
+
+    nav a {
+      margin-left: 1.5rem;
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      color: var(--ink);
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 4rem 1.5rem 2rem;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      max-width: 640px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+    }
+
+    /* Sections */
+    .section {
+      margin-top: 5rem;
+    }
+
+    .section h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 28px;
+      padding: 2.5rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    .grid {
+      display: grid;
+      gap: 3rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      border-radius: 999px;
+      background: var(--purple);
+      color: white;
+      font-weight: 500;
+      margin-top: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem 1.5rem;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <strong>Curl & Bloom</strong>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="services.html">Services</a>
+      <a href="survey.html">Hair Survey</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Natural Hair</h1>
+    <!-- NOTE: Write a grounding, philosophy-led introduction here -->
+    <p><!-- EDIT HERE --></p>
+  </section>
+
+  <main class="container">
+
+    <!-- ABOUT TEASER -->
+    <section class="section">
+      <div class="card">
+        <h2>About My Natural Hair Journey</h2>
+        <!-- NOTE: Short teaser linking to full About page -->
+        <p><!-- EDIT HERE --></p>
+        <a href="about.html" class="btn">Read My Story</a>
+      </div>
+    </section>
+
+    <!-- SERVICES PREVIEW -->
+    <section class="section">
+      <h2>Services</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Education & Guidance</h3>
+          <!-- NOTE: Describe 1:1 sessions, courses, or consultations -->
+          <p><!-- EDIT HERE --></p>
+          <!-- NOTE: Replace # with booking link later -->
+          <a href="#" class="btn">Book a Session</a>
+        </div>
+        <div class="card">
+          <h3>Upcoming Experiences</h3>
+          <!-- NOTE: Retreats, workshops, future offerings -->
+          <p><!-- EDIT HERE --></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HAIR SURVEY -->
+    <section class="section">
+      <div class="card">
+        <h2>Tell Me About Your Hair</h2>
+        <!-- NOTE: Explain purpose of the survey and what people gain -->
+        <p><!-- EDIT HERE --></p>
+        <!-- NOTE: Replace link with Google Form / Typeform later -->
+        <a href="#" class="btn">Start the Hair Survey</a>
+      </div>
+    </section>
+
+    <!-- BLOG PREVIEW -->
+    <section class="section">
+      <h2>From the Blog</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Blog Post Title</h3>
+          <!-- NOTE: Short excerpt -->
+          <p><!-- EDIT HERE --></p>
+          <a href="blog.html" class="btn">Read More</a>
+        </div>
+        <div class="card">
+          <h3>Blog Post Title</h3>
+          <p><!-- EDIT HERE --></p>
+          <a href="blog.html" class="btn">Read More</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © Curl & Bloom
+  </footer>
+
+</body>
+</html>
